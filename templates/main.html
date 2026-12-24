@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расчеты</title>
+</head>
+<style>
+        .main{
+        display:flex;
+        height:50%;
+        justify-content: center;
+
+
+    }
+    .colum{
+        display:flex;
+        gap:100px;
+    }
+        .colum_1{
+        display:flex;
+        gap:200px;
+    }
+        .ud_main{
+display:flex;
+gap:10px;
+flex-direction:column;
+padding:50px;
+    }
+</style>
+<body>
+     <div class="main">
+    <form action="/main" method="post">
+        <div class="ud_main">
+        <label>Введите название</label>
+        <input type="text" name="n_rashet">
+        <label>Введите сумму</label>
+        <input type="text" name="sum">
+        <button type="submit">Добавить</button>
+        </div>
+    </form>
+    </div>
+    <div class="colum">
+    <h1>Название:</h1>
+    <h1>Сумма:</h1>
+    <h1>Дата:</h1>
+    </div>
+    {%for name, price, created_at in ras%}
+    <div class="colum_1">
+    <h3>{{name}}</h3>
+    <h3>{{price}}</h3>
+    <h3>{{created_at}}</h3>
+    </div>
+    
+    {%endfor%}
+</body>
+</html>
