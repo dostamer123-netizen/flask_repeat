@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация</title>
+</head>
+<style>
+    body{
+        text-align: center;
+        
+    }
+    .main{
+        display:flex;
+        height:50%;
+        justify-content: center;
+margin-top:200px;
+
+    }
+    .ud_main{
+display:flex;
+gap:10px;
+flex-direction:column;
+background-color: gray;
+padding:50px;
+border-radius:50px;
+    }
+            label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #334155;
+        }
+        input {
+            width: 85%;
+            padding: 14px;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 14px;
+            outline: none;
+           
+            margin-bottom: 10px;
+        }
+                button {
+            width: 100%;
+            padding: 15px;
+            background: #31e7ff59;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 700;
+      
+            margin-top: 10px;
+        }
+        a{
+text-decoration:none;
+        }
+</style>
+<body>
+    <div class="main">
+        
+    <form action="/login" method="post">
+        <div class="ud_main">
+        <label>Введите логин</label>
+        <input type="text" name="login">
+        <label>Введите пароль</label>
+        <input type="text" name="password">
+        <button type="submit">Войти</button>
+        <a href="/register">Нет аккаунта</a>
+        </div>
+    </form>
+    
+    </div>
+</body>
+</html>
